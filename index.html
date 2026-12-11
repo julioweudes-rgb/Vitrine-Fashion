@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitrine Fashion | Loja de Roupas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="#">Vitrine<span>Fashion</span></a>
+    <nav><a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#carrinho">Carrinho</a></nav>
+    <button class="carrinho-topo" onclick="document.querySelector('#carrinho').scrollIntoView({behavior:'smooth'})">
+      🛍️ Carrinho <span id="contador">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div>
+        <p class="etiqueta">NOVA COLEÇÃO</p>
+        <h1>Seu estilo,<br><span>suas escolhas.</span></h1>
+        <p>Encontre roupas para todos os momentos.</p>
+        <a class="botao" href="#produtos">Ver produtos</a>
+      </div>
+      <div class="hero-arte">👕<span>✨</span></div>
+    </section>
+
+    <section class="secao" id="produtos">
+      <div class="titulo-secao">
+        <div><p class="etiqueta">ESCOLHA SEU LOOK</p><h2>Nossos produtos</h2></div>
+        <input id="busca" type="search" placeholder="Buscar roupa..." aria-label="Buscar roupa">
+      </div>
+      <div class="filtros" id="filtros">
+        <button class="filtro ativo" data-categoria="Todos">Todos</button>
+        <button class="filtro" data-categoria="Camisetas">Camisetas</button>
+        <button class="filtro" data-categoria="Calças">Calças</button>
+        <button class="filtro" data-categoria="Vestidos">Vestidos</button>
+        <button class="filtro" data-categoria="Calçados">Calçados</button>
+      </div>
+      <div class="grade-produtos" id="lista-produtos"></div>
+    </section>
+
+    <section class="secao carrinho-secao" id="carrinho">
+      <div class="titulo-secao"><div><p class="etiqueta">SEU PEDIDO</p><h2>Carrinho de compras</h2></div></div>
+      <div class="carrinho-layout">
+        <div id="itens-carrinho" class="itens-carrinho"><p class="vazio">Seu carrinho está vazio.</p></div>
+        <aside class="resumo">
+          <h3>Resumo da compra</h3>
+          <div class="linha"><span>Subtotal</span><strong id="subtotal">R$ 0,00</strong></div>
+          <div class="linha"><span>Entrega</span><strong id="entrega">Grátis</strong></div>
+          <div class="linha total"><span>Total</span><strong id="total">R$ 0,00</strong></div>
+          <button class="botao finalizar" id="finalizar">Finalizar pedido</button>
+          <small>Pedido demonstrativo: nenhum pagamento real será realizado.</small>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Vitrine Fashion · Sua loja de roupas</footer>
+  <script src="script.js"></script>
+</body>
+</html>
